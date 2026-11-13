@@ -13,9 +13,9 @@ import paho.mqtt.client as mqtt
 # Wprowadzamy dane naszej drukarki odczytane z urządzenia
 # Samą drukarkę nalezy przełączyć w tryb "Developer Mode" oraz włączyć w niej tryb LAN
 
-PRINTER_IP = "192.111.1.xx"        # IP drukarki w sieci LAN
-ACCESS_CODE = "11111111"           # Access Code drukarki
-SERIAL = "030911111111111"         # Numer seryjny drukarki
+PRINTER_IP = "          "        # IP drukarki w sieci LAN
+ACCESS_CODE = "         "           # Access Code drukarki
+SERIAL = "          "         # Numer seryjny drukarki
 
 
 PORT = 8883     # standardowy port dla MQTTS (zabezpieczone MQTT)
@@ -79,5 +79,4 @@ def main():
         sys.exit(1)
 
 
-if __name__ == "__main__":
-    main()
+main()
